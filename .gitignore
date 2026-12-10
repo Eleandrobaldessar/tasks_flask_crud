@@ -1,0 +1,53 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===== Ambientes virtuais =====
+.venv/
+venv/
+env/
+
+# ===== Flask =====
+instance/
+.webassets-cache
+flask_session/
+
+# ===== Banco de dados local =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Variáveis de ambiente e segredos =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Testes e qualidade =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ===== Notebooks =====
+.ipynb_checkpoints/
+
+# ===== Logs e temporários =====
+*.log
+*.tmp
+*.bak
+
+# ===== Editores / SO =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
